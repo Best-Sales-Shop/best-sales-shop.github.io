@@ -1,5 +1,28 @@
 [
   {
+    "code": 15,
+    "title": "Розумна плата JK BMS з активним балансиром",
+    "price": 27.67,
+    "price_uah": 1250,
+    "price_label": "~1250 грн",
+    "discount": "50%",
+    "rating": 98.2,
+    "sales": 694,
+    "published_at": "2026-11-28 09:02:20",
+    "published_ts": 1795849340.0,
+    "newest_rank": 0,
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S3f9944da82854db38277ec899b51360fy.jpg",
+    "category": "Consumer Electronics",
+    "links": {
+      "default": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4OB28daCpVCB5e6lOW7cvgo6BqN0iCfKvQTTiS5ZiGIOBfYggHvyyGnOdm7nnsthQPSNHrFcrmgJLi67ZWVPnBBsOYGaYgKomEtw9ox8N4xL7Htz7mH8PoIe7aJ2Wq7mak3AnIJocWwpIbtRwW5gQs525Y8KDs6Op7zkTNpuc06u6vsY4IAIrhDJ2Q0ZkVZlCLWiDEVnQf94J8pptUT3xXbbWd8IVIjpdziNJAbETyjICKDcZxz5BhZlSAtGLSRVYl22WwGlbhdwYCn8Txeiozpt5CBUCjQlQ3IPPu2BOgBPa2y5pAkQaWtuSboo9gEugs7G2BJjXbgHbqczuKhokBCgyyeVY289JVMM7j5x1IdnromlWt5aswnUITRU8JHNTqwvrCrPoGoz0J3QNiK2DgYoyLd7soZsc3NZWYDAsj3pJSYGytIFL8UyHV0EaOW3uk0pwpQZ89bYMyhkFyR2H6KlzYBDLLNBBnsFVKBzKfj2dwXXy85SDW8lbT2RjKW8dKwqRN93qCgFUjHBstWrIWCTNL6uvQQmo4fPEX0PvWbQOeLXQQHKAwHUzQFuUctqKFOZfQABWRV5Uy4M8OB4NxyYuTGXPm5LHE0eC8ZakmWFuUduxgOdXyosjhLgWGq6yYoWUrWFKqhaOoYYgA2bTGvwP3e4Cb7NkZQh5D8yGs6nihoZMn5wEHIwdOXbBpFPe32VKTSLZN2GY",
+      "tg": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4OB28daCpVCB5e6lOW7cvgo6BqN0iCfKvQTTiS5ZiGIOBfYggHvyyGnOdm7nnsthQPSNHrFcrmgJLi67ZWVPnBBsOYGaYgKomEtw9ox8N4xL7Htz7mH8PoIe7aJ2Wq7mak3AnIJocWwpIbtRwW5gQs525Y8KDs6Op7zkTNpuc06u6vsY4IAIrhDJ2Q0ZkVZlCLWiDEVnQf94J8pptUT3xXbbWd8IVIjpdziNJAbETyjICKDcZxz5BhZlSAtGLSRVYl22WwGlbhdwYCn8Txeiozpt5CBUCjQlQ3IPPu2BOgBPa2y5pAkQaWtuSboo9gEugs7G2BJjXbgHbqczuKhokBCgyyeVY289JVMM7j5x1IdnromlWt5aswnUITRU8JHNTqwvrCrPoGoz0J3QNiK2DgYoyLd7soZsc3NZWYDAsj3pJSYGytIFL8UyHV0EaOW3uk0pwpQZ89bYMyhkFyR2H6KlzYBDLLNBBnsFVKBzKfj2dwXXy85SDW8lbT2RjKW8dKwqRN93qCgFUjHBstWrIWCTNL6uvQQmo4fPEX0PvWbQOeLXQQHKAwHUzQFuUctqKFOZfQABWRV5Uy4M8OB4NxyYuTGXPm5LHE0eC8ZakmWFuUduxgOdXyosjhLgWGq6yYoWUrWFKqhaOoYYgA2bTGvwP3e4Cb7NkZQh5D8yGs6nihoZMn5wEHIwdOXbBpFPe32VKTSLZN2GY",
+      "tt": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4OB28daCpVCB5e6lOW7cvgo6BqN0iCfKvQTTiS5ZiGIOBfYggHvyyGnOdm7nnsthQPSNHrFcrmgJLi67ZWVPnBBsOYGaYgKomEtw9ox8N4xL7Htz7mH8PoIe7aJ2Wq7mak3AnIJocWwpIbtRwW5gQs525Y8KDs6Op7zkTNpuc06u6vsY4IAIrhDJ2Q0ZkVZlCLWiDEVnQf94J8pptUT3xXbbWd8IVIjpdziNJAbETyjICKDcZxz5BhZlSAtGLSRVYl22WwGlbhdwYCn8Txeiozpt5CBUCjQlQ3IPPu2BOgBPa2y5pAkQaWtuSboo9gEugs7G2BJjXbgHbqczuKhokBCgyyeVY289JVMM7j5x1IdnromlWt5aswnUITRU8JHNTqwvrCrPoGoz0J3QNiK2DgYoyLd7soZsc3NZWYDAsj3pJSYGytIFL8UyHV0EaOW3uk0pwpQZ89bYMyhkFyR2H6KlzYBDLLNBBnsFVKBzKfj2dwXXy85SDW8lbT2RjKW8dKwqRN93qCgFUjHBstWrIWCTNL6uvQQmo4fPEX0PvWbQOeLXQQHKAwHUzQFuUctqKFOZfQABWRV5Uy4M8OB4NxyYuTGXPm5LHE0eC8ZakmWFuUduxgOdXyosjhLgWGq6yYoWUrWFKqhaOoYYgA2bTGvwP3e4Cb7NkZQh5D8yGs6nihoZMn5wEHIwdOXbBpFPe32VKTSLZN2GY",
+      "ig": "https://s.click.aliexpress.com/e/_c4KoNvYz",
+      "yt": "https://s.click.aliexpress.com/e/_c39iTMeN",
+      "web": "https://s.click.aliexpress.com/e/_c4lsevbL"
+    }
+  },
+  {
     "code": 14,
     "title": "Ручний стартер для бензинових радіокерованих авто",
     "price": 7.51,
@@ -10,7 +33,7 @@
     "sales": 241,
     "published_at": "2026-11-28 08:35:39",
     "published_ts": 1795847739.0,
-    "newest_rank": 0,
+    "newest_rank": 1,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb509dd0ed88248a6a02b4ebffa17f0837.jpg",
     "category": "Toys & Hobbies",
     "links": {
@@ -33,7 +56,7 @@
     "sales": 362,
     "published_at": "2026-11-28 08:33:22",
     "published_ts": 1795847602.0,
-    "newest_rank": 1,
+    "newest_rank": 2,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sab675e96de63425aade28e9a4261f971n.jpg",
     "category": "Motorcycle Equipments & Parts",
     "links": {
@@ -56,7 +79,7 @@
     "sales": 419,
     "published_at": "2026-11-27 23:20:37",
     "published_ts": 1795814437.0,
-    "newest_rank": 2,
+    "newest_rank": 3,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S11a465a36871469caf0bb939470fbbf2m.jpg",
     "category": "Home & Garden",
     "links": {
@@ -79,7 +102,7 @@
     "sales": 532,
     "published_at": "2026-11-27 23:04:26",
     "published_ts": 1795813466.0,
-    "newest_rank": 3,
+    "newest_rank": 4,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa94429ea23c247d0a387e541e6997938p.jpg",
     "category": "Beauty & Health",
     "links": {
@@ -102,7 +125,7 @@
     "sales": 183,
     "published_at": "2026-11-27 22:02:01",
     "published_ts": 1795809721.0,
-    "newest_rank": 4,
+    "newest_rank": 5,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sef0f05e560d44103a30c9aea93474e0eF.png",
     "category": "Consumer Electronics",
     "links": {
@@ -125,7 +148,7 @@
     "sales": 3318,
     "published_at": "2026-11-27 12:34:49",
     "published_ts": 1795775689.0,
-    "newest_rank": 5,
+    "newest_rank": 6,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S0407bf8b9e904ac580d1a8326d788e44Q.png",
     "category": "Automobiles, Parts & Accessories",
     "links": {
@@ -148,7 +171,7 @@
     "sales": 1670,
     "published_at": "2026-11-27 08:53:51",
     "published_ts": 1795762431.0,
-    "newest_rank": 6,
+    "newest_rank": 7,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S69cebd1c964643c38bb6d6c53fd7d55bG.jpg",
     "category": "Tools",
     "links": {
@@ -171,7 +194,7 @@
     "sales": 2040,
     "published_at": "2026-11-27 08:32:18",
     "published_ts": 1795761138.0,
-    "newest_rank": 7,
+    "newest_rank": 8,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S10faadef94d14997b62411f9427adfbbO.jpg",
     "category": "Home & Garden",
     "links": {
@@ -194,7 +217,7 @@
     "sales": 1773,
     "published_at": "2026-11-27 08:27:30",
     "published_ts": 1795760850.0,
-    "newest_rank": 8,
+    "newest_rank": 9,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S7d164c280a244abebf87c0aac853768eE.jpg",
     "category": "Tools",
     "links": {
@@ -217,7 +240,7 @@
     "sales": 508,
     "published_at": "2026-11-26 23:25:57",
     "published_ts": 1795728357.0,
-    "newest_rank": 9,
+    "newest_rank": 10,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S88a82b4f1c734b7c9a698e60971f3f7e3.jpg",
     "category": "Топ знахідки",
     "links": {
@@ -240,7 +263,7 @@
     "sales": 457,
     "published_at": "2026-11-26 23:18:46",
     "published_ts": 1795727926.0,
-    "newest_rank": 10,
+    "newest_rank": 11,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Saad1a7e1325f47a39feaa5d048f6ac7cc.jpg",
     "category": "Lights & Lighting",
     "links": {
@@ -263,7 +286,7 @@
     "sales": 1197,
     "published_at": "2026-11-26 23:15:56",
     "published_ts": 1795727756.0,
-    "newest_rank": 11,
+    "newest_rank": 12,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S506a2676b84a4a2aa3cbfe17b608e2c1Y.png",
     "category": "Automobiles, Parts & Accessories",
     "links": {
@@ -286,7 +309,7 @@
     "sales": 1392,
     "published_at": "2026-11-26 22:54:23",
     "published_ts": 1795726463.0,
-    "newest_rank": 12,
+    "newest_rank": 13,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S715e65ed06704a19829de80aa990b4f01.jpg",
     "category": "Топ знахідки",
     "links": {
@@ -309,7 +332,7 @@
     "sales": 3600,
     "published_at": "2026-11-26 22:51:09",
     "published_ts": 1795726269.0,
-    "newest_rank": 13,
+    "newest_rank": 14,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S1844b258f0364b72a1542f095881d19em.jpg",
     "category": "Топ знахідки",
     "links": {
@@ -332,7 +355,7 @@
     "sales": 3600,
     "published_at": "2026-11-26 22:36:06",
     "published_ts": 1795725366.0,
-    "newest_rank": 14,
+    "newest_rank": 15,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S1844b258f0364b72a1542f095881d19em.jpg",
     "category": "Топ знахідки",
     "links": {
@@ -355,7 +378,7 @@
     "sales": 4180,
     "published_at": "2026-11-26 22:18:23",
     "published_ts": 1795724303.0,
-    "newest_rank": 15,
+    "newest_rank": 16,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S36faa767f94c4eb2be9c1eaf937ef1f6K.jpg",
     "category": "Топ знахідки",
     "links": {
