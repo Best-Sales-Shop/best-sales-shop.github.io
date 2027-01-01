@@ -2,8 +2,8 @@
 
 > Введіть номер знахідки з відео (наприклад, 12) або оберіть категорію. Каталог перевірених товарів з AliExpress з орієнтовними цінами в гривнях (UAH) та доларах (USD), рейтингами продавців, кількістю замовлень і прямими посиланнями на покупку з доставкою в Україну (Нова Пошта, Укрпошта, Meest, 2–4 тижні).
 
-- Оновлено: 2026-12-31 21:51
-- Усього товарів у каталозі: 50
+- Оновлено: 2027-01-01 13:27
+- Усього товарів у каталозі: 51
 - Головна вітрина: https://best-sales-shop.github.io/
 - Повний каталог для ШІ (Markdown): https://best-sales-shop.github.io/llms-full.txt
 - Структурований JSON-фід товарів: https://best-sales-shop.github.io/products.json
@@ -11,6 +11,18 @@
 - Telegram-канал з відеооглядами: t.me/TheBestSalesShop
 
 ## Категорії та популярні товари
+
+### Lights & Lighting (13 шт.)
+- [#171 RGB підсвітка для ПК монітора з синхронізацією](https://best-sales-shop.github.io/p/171.html) | EN: 24-34 Inch USB PC LED Strip Lights Computer Sync Light Strip Monitor RGB Screen LED Backlight f — ~950 грн (~$20.92), рейтинг 93.9%, замовлень 1742+. Замовити: https://s.click.aliexpress.com/e/_c3eR2XEc
+- [#167 Розумна LED-стрічка з датчиком руху та захистом від вологи](https://best-sales-shop.github.io/p/167.html) | EN: Smart PIR Motion Sensor Super Bright COB LED Strip Neon Light Auto ON/OFF 320leds/m Waterproof  — ~490 грн (~$10.79), рейтинг 98.0%, замовлень 1215+. Замовити: https://s.click.aliexpress.com/e/_c3T6neHa
+- [#45 Компактний магнітний LED-ліхтарик на акумуляторі](https://best-sales-shop.github.io/p/45.html) | EN: New Portable COB LED Flashlight USB Rechargeable Work Light Magnetic Lanterna Hanging Lamp with — ~310 грн (~$6.73), рейтинг 98.0%, замовлень 2994+. Замовити: https://s.click.aliexpress.com/e/_c3HLh7n6
+- [#43 Багатофункціональний ліхтар Nitecore NWL20 з USB-C](https://best-sales-shop.github.io/p/43.html) | EN: NITECORE NWL20 USB-C Rechargeable Work Light 180° Adjustable Multifunctional Triple Output Floo — ~1590 грн (~$34.95), рейтинг 99.1%, замовлень 338+. Замовити: https://s.click.aliexpress.com/e/_c3TI75Ho
+- [#36 Потужний акумуляторний кемпінговий LED-ліхтар](https://best-sales-shop.github.io/p/36.html) | EN: LED Camping Tent Light Rechargeable Searchlight High Power Outdoor Emergency Lighting Waterproo — ~830 грн (~$18.30), рейтинг 96.4%, замовлень 1660+. Замовити: https://s.click.aliexpress.com/e/_c4EX9Mnr
+- [#34 Компактна акумуляторна LED-лампа для кемпінгу та дому](https://best-sales-shop.github.io/p/34.html) | EN: 1/2/5/8pcs High Power LED Light Charging Emergency Lamp Outdoor Portable Lanterns BBQ Camping L — ~320 грн (~$7.16), рейтинг 92.2%, замовлень 1918+. Замовити: https://s.click.aliexpress.com/e/_c4bryM3J
+- [#33 Водонепроникний мініліхтар XTAR SD1 для кемпінгу](https://best-sales-shop.github.io/p/33.html) | EN: XTAR SD1 Mini Diving Flashlight Rechargeable Portable Waterproof Flashlight for Outdoor Camping — ~900 грн (~$19.90), рейтинг 95.8%, замовлень 429+. Замовити: https://s.click.aliexpress.com/e/_c3cu3njJ
+- [#28 Потужний налобний ліхтарик із сенсором руху](https://best-sales-shop.github.io/p/28.html) | EN: 9 Led Strong Light Headlamp USB Rechageable Motion Sensor Headlight Portable Fishing Camping Ou — ~410 грн (~$9.14), рейтинг 96.1%, замовлень 5735+. Замовити: https://s.click.aliexpress.com/e/_c3lx0gWh
+- [#26 Вологозахищений RGB LED прожектор для двору та будинку](https://best-sales-shop.github.io/p/26.html) | EN: Led RGB Flood Light 20W 30W 50W 100W IP68 Outdoor Floodlight Spotlight AC 220V/110V Reflector P — ~300 грн (~$6.59), рейтинг 95.8%, замовлень 300+. Замовити: https://s.click.aliexpress.com/e/_c4omYozf
+- [#9 Компактний акумуляторний ліхтар для кемпінгу та блекаутів](https://best-sales-shop.github.io/p/9.html) | EN: Portable Outdoor Hanging Lights USB Rechargeable Camping Light Night Emergency Light Waterproof — ~440 грн (~$9.64), рейтинг 97.0%, замовлень 172+. Замовити: https://s.click.aliexpress.com/e/_c39ePu13
 
 ### Home Improvement (2 шт.)
 - [#170 Міні ДБЖ для роутера зі змінними акумуляторами](https://best-sales-shop.github.io/p/170.html) | EN: 18650 Replaceable Battery Mini DC UPS Uninterruptible Power Supply 5V 9V 12V 220V for Router Wi — ~960 грн (~$21.26), рейтинг 93.5%, замовлень 146+. Замовити: https://s.click.aliexpress.com/e/_c4NNCuUM
@@ -21,18 +33,6 @@
 - [#168 Туристичний надувний килимок Naturehike](https://best-sales-shop.github.io/p/168.html) | EN: Naturehike Inflatable Mattress Camping Mattress Air Mattress Ultralight Outdoor Sleeping Pad Fo — ~1650 грн (~$36.40), рейтинг 98.0%, замовлень 654+. Замовити: https://s.click.aliexpress.com/e/_c4q5Aws0
 - [#44 Зимова термобілизна COPOZZ](https://best-sales-shop.github.io/p/44.html) | EN: COPOZZ Winter Ski Thermal Underwear Sets Men Women Sweatwicking Breathable Quick Dry Tracksuit  — ~2040 грн (~$44.89), рейтинг 96.2%, замовлень 483+. Замовити: https://s.click.aliexpress.com/e/_c39YrCVS
 - [#31 Портативна насадка-обігрівач на газовий пальник](https://best-sales-shop.github.io/p/31.html) | EN: Mini Gas Heater Stove Wear-resistant Outdoor Camping   Portable Steel Warmer Heating Cover Equi — ~750 грн (~$16.63), рейтинг 94.5%, замовлень 443+. Замовити: https://s.click.aliexpress.com/e/_c3BpAsUZ
-
-### Lights & Lighting (12 шт.)
-- [#167 Розумна LED-стрічка з датчиком руху та захистом від вологи](https://best-sales-shop.github.io/p/167.html) | EN: Smart PIR Motion Sensor Super Bright COB LED Strip Neon Light Auto ON/OFF 320leds/m Waterproof  — ~490 грн (~$10.79), рейтинг 98.0%, замовлень 1215+. Замовити: https://s.click.aliexpress.com/e/_c3T6neHa
-- [#45 Компактний магнітний LED-ліхтарик на акумуляторі](https://best-sales-shop.github.io/p/45.html) | EN: New Portable COB LED Flashlight USB Rechargeable Work Light Magnetic Lanterna Hanging Lamp with — ~310 грн (~$6.73), рейтинг 98.0%, замовлень 2994+. Замовити: https://s.click.aliexpress.com/e/_c3HLh7n6
-- [#43 Багатофункціональний ліхтар Nitecore NWL20 з USB-C](https://best-sales-shop.github.io/p/43.html) | EN: NITECORE NWL20 USB-C Rechargeable Work Light 180° Adjustable Multifunctional Triple Output Floo — ~1590 грн (~$34.95), рейтинг 99.1%, замовлень 338+. Замовити: https://s.click.aliexpress.com/e/_c3TI75Ho
-- [#36 Потужний акумуляторний кемпінговий LED-ліхтар](https://best-sales-shop.github.io/p/36.html) | EN: LED Camping Tent Light Rechargeable Searchlight High Power Outdoor Emergency Lighting Waterproo — ~830 грн (~$18.30), рейтинг 96.4%, замовлень 1660+. Замовити: https://s.click.aliexpress.com/e/_c4EX9Mnr
-- [#34 Компактна акумуляторна LED-лампа для кемпінгу та дому](https://best-sales-shop.github.io/p/34.html) | EN: 1/2/5/8pcs High Power LED Light Charging Emergency Lamp Outdoor Portable Lanterns BBQ Camping L — ~320 грн (~$7.16), рейтинг 92.2%, замовлень 1918+. Замовити: https://s.click.aliexpress.com/e/_c4bryM3J
-- [#33 Водонепроникний мініліхтар XTAR SD1 для кемпінгу](https://best-sales-shop.github.io/p/33.html) | EN: XTAR SD1 Mini Diving Flashlight Rechargeable Portable Waterproof Flashlight for Outdoor Camping — ~900 грн (~$19.90), рейтинг 95.8%, замовлень 429+. Замовити: https://s.click.aliexpress.com/e/_c3cu3njJ
-- [#28 Потужний налобний ліхтарик із сенсором руху](https://best-sales-shop.github.io/p/28.html) | EN: 9 Led Strong Light Headlamp USB Rechageable Motion Sensor Headlight Portable Fishing Camping Ou — ~410 грн (~$9.14), рейтинг 96.1%, замовлень 5735+. Замовити: https://s.click.aliexpress.com/e/_c3lx0gWh
-- [#26 Вологозахищений RGB LED прожектор для двору та будинку](https://best-sales-shop.github.io/p/26.html) | EN: Led RGB Flood Light 20W 30W 50W 100W IP68 Outdoor Floodlight Spotlight AC 220V/110V Reflector P — ~300 грн (~$6.59), рейтинг 95.8%, замовлень 300+. Замовити: https://s.click.aliexpress.com/e/_c4omYozf
-- [#9 Компактний акумуляторний ліхтар для кемпінгу та блекаутів](https://best-sales-shop.github.io/p/9.html) | EN: Portable Outdoor Hanging Lights USB Rechargeable Camping Light Night Emergency Light Waterproof — ~440 грн (~$9.64), рейтинг 97.0%, замовлень 172+. Замовити: https://s.click.aliexpress.com/e/_c39ePu13
-- [#22 Водонепроникна вулична гірлянда на 10 метрів](https://best-sales-shop.github.io/p/22.html) | EN: 110V 220V 10M 100 Led String Garland Christmas Tree Chain Fairy Light  Waterproof Home Garden P — ~170 грн (~$3.76), рейтинг 94.4%, замовлень 321+. Замовити: https://s.click.aliexpress.com/e/_c4OayDWd
 
 ### Automobiles, Parts & Accessories (6 шт.)
 - [#46 Автосканер Vgate iCar Pro OBD2 для діагностики авто](https://best-sales-shop.github.io/p/46.html) | EN: Vgate ICar Pro ELM327 V2.3 For VW For Skoda OBD 2 OBD2 Car Auto Diagnostic Scanner WIFI Bluetoo — ~1010 грн (~$22.30), рейтинг 94.7%, замовлень 100+. Замовити: https://s.click.aliexpress.com/e/_c3ZkH6C0
